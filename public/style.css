@@ -1,0 +1,149 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fefefe;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background: #f06292;
+  color: white;
+  padding: 1rem;
+  border-radius: 0 0 20px 20px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 2rem;
+}
+
+footer {
+  background: #f06292;
+  color: white;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-radius: 20px 20px 0 0;
+}
+.presentacion {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px; /* espacio entre la foto y el texto */
+  margin: 20px auto;
+  max-width: 1000px;
+}
+
+.foto {
+  width: 500px;
+  border-radius: 60px; /* redondear la imagen */
+}
+
+.texto h3 {
+  max-width: 5000px;
+   margin-bottom: 20px;
+  color:#9f1140;
+  font-size: 30px;
+}
+.texto p2 {
+
+  margin-bottom: 20px;
+  font-size: 25px;
+  color:#2c0865;
+}
+
+.texto h2 {
+  color:#ac1548 ;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+.texto h4 {
+  color:#ac1548 ;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+.texto p1 {
+ 
+  margin-bottom: 20px;
+  font-size: 20px;
+  color:#2c0865;
+}
+
+
+@media (max-width: 768px) {
+  .presentacion {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .foto {
+    width: 18087px;
+  }
+}
+
+.equipo-vertical {
+  display: flex;
+  flex-direction: column; /* cada persona una debajo de la otra */
+  align-items: center;
+  gap: 60px; /* espacio entre cada bloque */
+  margin: 50px auto;
+  max-width: 900px;
+}
+
+.persona {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 20px 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 800px;
+}
+
+.persona.reverse {
+  flex-direction: row-reverse; /* imagen a la derecha, texto a la izquierda */
+}
+
+.foto {
+  width: 220px;
+  height: 220px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.texto {
+  max-width: 450px;
+  text-align: left;
+}
+
+h3 {
+  color: #c2185b;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 700px) {
+   .persona {
+    flex-direction: column;
+    text-align: center;
+  }
+  .persona.reverse {
+    flex-direction: column;
+  }
+  .texto {
+    text-align: center;
+  }
+}
